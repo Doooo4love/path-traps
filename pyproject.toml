@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "path-traps"
+version = "0.1.0"
+description = "Scan Python for path-handling mistakes that work on your machine and break elsewhere"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+
+[project.scripts]
+path-traps = "path_traps.cli:main"
+
+[tool.setuptools]
+packages = ["path_traps"]
